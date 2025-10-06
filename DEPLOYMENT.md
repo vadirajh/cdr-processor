@@ -16,7 +16,7 @@ Production deployment guide for CDR Processing System.
 ### 1. Clone Repository
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/vadirajh/cdr-processor.git
 cd cdr-processor
 ```
 

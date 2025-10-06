@@ -7,7 +7,7 @@ Real-time Call Detail Record processing with live progress tracking and data vis
 **Prerequisites**: Docker Desktop
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/vadirajh/cdr-processor.git 
 cd cdr-processor
 docker-compose up --build
 ```
