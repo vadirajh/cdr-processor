@@ -1,0 +1,4 @@
+123,5000
+invalid line here
+1234,a03,9523
+7296,tooshort

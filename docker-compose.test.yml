@@ -1,0 +1,23 @@
+version: '3.8'
+
+services:
+  backend:
+    build: ./backend
+    environment:
+      DATABASE_URL: postgresql://test_user:test_pass@test_db:5432/test_db
+    depends_on:
+      - test_db
+    command: pytest tests/ -v --cov=app
+
+  test_db:
+    image: postgres:15-alpine
+    environment:
+      POSTGRES_USER: test_user
+      POSTGRES_PASSWORD: test_pass
+      POSTGRES_DB: test_db
+    tmpfs:
+      - /var/lib/postgresql/data
+
+  frontend:
+    build: ./backend
+    command: npm test -- --run
